@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<!--Created by Ardora - www.webardora.net-->
+<!--ArdoraDamero-->
+<!--bajo licencia Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)
+para otros usos contacte con el autor-->
+<html lang="es">
+<head><meta charset="utf-8" /><title></title>
+<link type="text/css" href="Damero_resources/css/ardoraDamero.css" rel="stylesheet" />
+<script language="javascript" type="text/javascript" src="Damero_resources/js/jquery.js"></script>
+<script language="javascript" type="text/javascript" src="Damero_resources/js/jquery-ui.min.js"></script>
+<script language="javascript" type="text/javascript" src="Damero_resources/js/jquery.ui.touch-punch.min.js"></script>
+<script language="javascript" type="text/javascript" src="Damero_resources/js/ardoraDameroCFG.js"></script>
+<script language="javascript" type="text/javascript" src="Damero_resources/js/ardoraScorm.js"></script>
+<script language="javascript" type="text/javascript" src="Damero_resources/js/ardoraDamero.js"></script>
+<script language="javascript" type="text/javascript" src="Damero_resources/js/ardoraTab.js"></script>
+</head>
+<body onLoad="loadPage()" onbeforeunload="unloadPage()" onUnload="unloadPage()">
+<div id="ardoraMain">
+<div id="ardoraEnu"><SPAN style="font-size:12px;color:#000000">Conceptos matematicos basicos</SPAN></div>
+  <div id="ardoraAct">
+  <table  id="tableDam">
+<tr>
+<td class="topLet"></td>
+<td class="topLet" id="letT1">A</td>
+<td class="topLet" id="letT2">B</td>
+<td class="topLet" id="letT3">C</td>
+<td class="topLet" id="letT4">D</td>
+<td class="topLet" id="letT5">E</td>
+<td class="topLet" id="letT6">F</td>
+<td class="topLet" id="letT7">G</td>
+<td class="topLet" id="letT8">H</td>
+<td class="topLet" id="letT9">I</td>
+<td class="topLet" id="letT10">J</td>
+</tr>
+<tr>
+<td class="topLet" id="numL1">1</td>
+<td class="damCell" id="c1_1"><input id="ic1_1" name="ic1_1" type="text" class="cell" maxlength="1"/></td>
+<td class="damCell" id="c1_2"><input id="ic1_2" name="ic1_2" type="text" class="cell" maxlength="1"/></td>
+<td class="damCell" id="c1_3"><input id="ic1_3" name="ic1_3" type="text" class="cell" maxlength="1"/></td>
+<td class="damCell" id="c1_4"><input id="ic1_4" name="ic1_4" type="text" class="cell" maxlength="1"/></td>
+<td class="damCell" id="c1_5"><input id="ic1_5" name="ic1_5" type="text" class="cell" maxlength="1"/></td>
+<td class="damCell" id="c1_6"><input id="ic1_6" name="ic1_6" type="text" class="cell" maxlength="1"/></td>
+<td class="damCell" id="c1_7"><input id="ic1_7" name="ic1_7" type="text" class="cell" maxlength="1"/></td>
+<td class="damCell" id="c1_8"><input id="ic1_8" name="ic1_8" type="text" class="cell" maxlength="1"/></td>
+<td class="damCell" id="c1_9"><input id="ic1_9" name="ic1_9" type="text" class="cell" maxlength="1"/></td>
+<td class="blackCell"></td>
+</tr>
+<tr>
+<td class="topLet" id="numL2">2</td>
+<td class="damCell" id="c2_1"><input id="ic2_1" name="ic2_1" type="text" class="cell" maxlength="1"/></td>
+<td class="damCell" id="c2_2"><input id="ic2_2" name="ic2_2" type="text" class="cell" maxlength="1"/></td>
+<td class="damCell" id="c2_3"><input id="ic2_3" name="ic2_3" type="text" class="cell" maxlength="1"/></td>
+<td class="damCell" id="c2_4"><input id="ic2_4" name="ic2_4" type="text" class="cell" maxlength="1"/></td>
+<td class="damCell" id="c2_5"><input id="ic2_5" name="ic2_5" type="text" class="cell" maxlength="1"/></td>
+<td class="damCell" id="c2_6"><input id="ic2_6" name="ic2_6" type="text" class="cell" maxlength="1"/></td>
+<td class="damCell" id="c2_7"><input id="ic2_7" name="ic2_7" type="text" class="cell" maxlength="1"/></td>
+<td class="damCell" id="c2_8"><input id="ic2_8" name="ic2_8" type="text" class="cell" maxlength="1"/></td>
+<td class="damCell" id="c2_9"><input id="ic2_9" name="ic2_9" type="text" class="cell" maxlength="1"/></td>
+<td class="damCell" id="c2_10"><input id="ic2_10" name="ic2_10" type="text" class="cell" maxlength="1"/></td>
+</tr>
+  </table>
+<div id="ardoraQue"></div>
+<canvas id="ardoraActCanvas" width="2px" height="2px"></canvas>
+<svg id="ardoraActSVG" width="100%" height="100%" style="position: absolute; top:0; left:0; z-index:5000; visibility:hidden;"></svg>
+  </div>
+<div id="ardoraTab">
+<div id="buttonOk" tabindex="0"><svg id="buttonOkSVG" width="70" height="70" viewBox="0 0 70 70" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="grad" gradientUnits="userSpaceOnUse" cx="34" cy="34" r="30" fx="34" fy="34"><stop id="stop1" offset="0%" stop-color="#000000"/><stop id="stop2" offset="100%" stop-color="#000000"/></radialGradient></defs><rect id="outerRect" x="1" y="1" width="68" height="68" fill="#000000"/><rect id="innerRect" x="10" y="10" width="50" height="50" fill="url(#grad)" stroke="#000000" stroke-width="1"/><text id="buttonText" x="25" y="48" font-family="Verdana" font-size="36" font-weight="bold" fill="#000000">?</text></svg></div>
+</div></div>
+<div id="ardoraAlumSCORM"><p></p></div>
+</body></html>
