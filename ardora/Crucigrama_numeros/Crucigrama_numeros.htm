@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<!--Created by Ardora - www.webardora.net-->
+<!--ArdoranumGra-->
+<!--bajo licencia Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)
+para otros usos contacte con el autor-->
+<html lang="es">
+<head><meta charset="utf-8" /><title></title>
+<link type="text/css" href="Crucigrama_numeros_resources/css/ardoranumGra.css" rel="stylesheet" />
+<script language="javascript" type="text/javascript" src="Crucigrama_numeros_resources/js/jquery.js"></script>
+<script language="javascript" type="text/javascript" src="Crucigrama_numeros_resources/js/jquery-ui.min.js"></script>
+<script language="javascript" type="text/javascript" src="Crucigrama_numeros_resources/js/jquery.ui.touch-punch.min.js"></script>
+<script language="javascript" type="text/javascript" src="Crucigrama_numeros_resources/js/ardoranumGraCFG.js"></script>
+<script language="javascript" type="text/javascript" src="Crucigrama_numeros_resources/js/ardoraScorm.js"></script>
+<script language="javascript" type="text/javascript" src="Crucigrama_numeros_resources/js/ardoranumGra.js"></script>
+<script language="javascript" type="text/javascript" src="Crucigrama_numeros_resources/js/ardoraTab.js"></script>
+</head>
+<body onLoad="loadPage()" onbeforeunload="unloadPage()" onUnload="unloadPage()">
+<div id="ardoraMain">
+<div id="ardoraEnu"><SPAN style="font-size:32px;color:#8080FF">Crucigrama de Números</SPAN><br><SPAN style="font-size:32px;color:#8080FF">Geometria Euclidiana</SPAN></div>
+  <div id="ardoraAct">
+  <table  id="tableNG">
+<tr>
+<td id="s0_0">5</td>
+<td class="ngCell" id="sel1_0"><select id="selc1_0" name="selc1_0" type="text" class="cell"><option value="+">+</option><option value="-">-</option><option value="*">*</option><option value="/">/</option></select></td>
+<td id="s2_0">8</td>
+<td class="ngCell" id="sel3_0"><select id="selc3_0" name="selc3_0" type="text" class="cell"><option value="+">+</option><option value="-">-</option><option value="*">*</option><option value="/">/</option></select></td>
+<td id="s4_0">2</td>
+<td class="sol" id="r5_0">20</td>
+</tr>
+<tr>
+<td class="ngCell" id="sel0_1"><select id="selc0_1" name="selc0_1" type="text" class="cell"><option value="+">+</option><option value="-">-</option><option value="*">*</option><option value="/">/</option></select></td>
+<td class="blackCell" id="b1_1"></td>
+<td class="ngCell" id="sel2_1"><select id="selc2_1" name="selc2_1" type="text" class="cell"><option value="+">+</option><option value="-">-</option><option value="*">*</option><option value="/">/</option></select></td>
+<td class="blackCell" id="b3_1"></td>
+<td class="ngCell" id="sel4_1"><select id="selc4_1" name="selc4_1" type="text" class="cell"><option value="+">+</option><option value="-">-</option><option value="*">*</option><option value="/">/</option></select></td>
+<td class="blackCell" id="b5_1"></td>
+</tr>
+<tr>
+<td id="s0_2">2</td>
+<td class="ngCell" id="sel1_2"><select id="selc1_2" name="selc1_2" type="text" class="cell"><option value="+">+</option><option value="-">-</option><option value="*">*</option><option value="/">/</option></select></td>
+<td id="s2_2">3</td>
+<td class="ngCell" id="sel3_2"><select id="selc3_2" name="selc3_2" type="text" class="cell"><option value="+">+</option><option value="-">-</option><option value="*">*</option><option value="/">/</option></select></td>
+<td id="s4_2">6</td>
+<td class="sol" id="r5_2">11</td>
+</tr>
+<tr>
+<td class="ngCell" id="sel0_3"><select id="selc0_3" name="selc0_3" type="text" class="cell"><option value="+">+</option><option value="-">-</option><option value="*">*</option><option value="/">/</option></select></td>
+<td class="blackCell" id="b1_3"></td>
+<td class="ngCell" id="sel2_3"><select id="selc2_3" name="selc2_3" type="text" class="cell"><option value="+">+</option><option value="-">-</option><option value="*">*</option><option value="/">/</option></select></td>
+<td class="blackCell" id="b3_3"></td>
+<td class="ngCell" id="sel4_3"><select id="selc4_3" name="selc4_3" type="text" class="cell"><option value="+">+</option><option value="-">-</option><option value="*">*</option><option value="/">/</option></select></td>
+<td class="blackCell" id="b5_3"></td>
+</tr>
+<tr>
+<td id="s0_4">1</td>
+<td class="ngCell" id="sel1_4"><select id="selc1_4" name="selc1_4" type="text" class="cell"><option value="+">+</option><option value="-">-</option><option value="*">*</option><option value="/">/</option></select></td>
+<td id="s2_4">1</td>
+<td class="ngCell" id="sel3_4"><select id="selc3_4" name="selc3_4" type="text" class="cell"><option value="+">+</option><option value="-">-</option><option value="*">*</option><option value="/">/</option></select></td>
+<td id="s4_4">3</td>
+<td class="sol" id="r5_4">-1</td>
+</tr>
+<tr>
+<td class="sol" id="r0_5">6</td>
+<td class="blackCell" id="b1_5"></td>
+<td class="sol" id="r2_5">25</td>
+<td class="blackCell" id="b3_5"></td>
+<td class="sol" id="r4_5">5</td>
+<td class="blackCell" id="b5_5"></td>
+</tr>
+   </table>
+<canvas id="ardoraActCanvas" width="2px" height="2px"></canvas>
+<svg id="ardoraActSVG" width="100%" height="100%" style="position: absolute; top:0; left:0; z-index:5000; visibility:hidden;"></svg>
+  </div>
+<div id="ardoraTab">
+<div id="buttonOk" tabindex="0"><svg id="buttonOkSVG" width="70" height="70" viewBox="0 0 70 70" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="grad" gradientUnits="userSpaceOnUse" cx="34" cy="34" r="30" fx="34" fy="34"><stop id="stop1" offset="0%" stop-color="#000000"/><stop id="stop2" offset="100%" stop-color="#000000"/></radialGradient></defs><rect id="outerRect" x="1" y="1" width="68" height="68" fill="#000000"/><rect id="innerRect" x="10" y="10" width="50" height="50" fill="url(#grad)" stroke="#000000" stroke-width="1"/><text id="buttonText" x="25" y="48" font-family="Verdana" font-size="36" font-weight="bold" fill="#000000">?</text></svg></div>
+</div></div>
+<div id="ardoraAlumSCORM"><p></p></div>
+<div id="ardoraAutor"><p></p></div>
+</body></html>
