@@ -1,0 +1,45 @@
+{
+  "title": "Geometria euclidiana",
+  "date": "2/12/26",
+  "description": {},
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "geometria_euclidiana.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 6,
+  "mediaFiles": 21,
+  "totalSize": 307300,
+  "files": [
+    "1-resized.jpg",
+    "2-resized.jpg",
+    "3-resized.jpg",
+    "4-resized.jpg",
+    "5-resized.jpg",
+    "6-resized.jpg",
+    "7-resized.jpg",
+    "8-resized.jpg",
+    "9-resized.jpg",
+    "circulo.jpg",
+    "cuadrado.png",
+    "favicon.ico",
+    "geo_eucli.png",
+    "geometria_euclidiana.jclic",
+    "geometria_euclidiana.jclic.js",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json",
+    "rectangulo-resized.jpg",
+    "rombo.jpg",
+    "trapecio.jpg",
+    "triangulo_escaleno.jpg"
+  ]
+}
